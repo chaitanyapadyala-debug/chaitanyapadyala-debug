@@ -1,0 +1,16 @@
+<svg width="1000" height="16" viewBox="0 0 1000 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes pulseLine {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    @keyframes travel {
+      0% { transform: translateX(-200px); }
+      100% { transform: translateX(1000px); }
+    }
+    .base-line { animation: pulseLine 3s ease-in-out infinite; }
+    .beam { animation: travel 3.5s linear infinite; }
+  </style>
+  <line class="base-line" x1="0" y1="8" x2="1000" y2="8" stroke="#1e293b" stroke-width="2"/>
+  <rect class="beam" x="0" y="6" width="180" height="4" rx="2" fill="#38bdf8"/>
+</svg>
