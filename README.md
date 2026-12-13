@@ -1,6 +1,6 @@
 <!-- 1. CUSTOM CSS-IN-SVG DATA SCIENTIST HERO BANNER -->
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Data Scientist Neural Banner" width="100%" />
+  <img src="./hero-banner.svg" alt="Data Scientist Neural Banner" width="100%" />
 </div>
 
 <br/>
@@ -13,7 +13,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/cyber-divider.svg" alt="Animated Divider" width="100%" />
+  <img src="./cyber-divider.svg" alt="Animated Divider" width="100%" />
 </div>
 
 ### 🧬 About Me & Data Science Focus
@@ -28,7 +28,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/cyber-divider.svg" alt="Animated Divider" width="100%" />
+  <img src="./cyber-divider.svg" alt="Animated Divider" width="100%" />
 </div>
 
 ### 📈 Live GitHub Telemetry & Streak Cards
@@ -45,7 +45,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/cyber-divider.svg" alt="Animated Divider" width="100%" />
+  <img src="./cyber-divider.svg" alt="Animated Divider" width="100%" />
 </div>
 
 ### 🐉 Contribution Grid Cyber-Snake Animation
